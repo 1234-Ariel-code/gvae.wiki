@@ -78,6 +78,6 @@ The figures generated here correspond to:
 
 ## Related pages
 
-- See **[Repository Structure](../../wiki/Repository-Structure)** for where `figures/` fits in the repo.
-- See **[Entrypoints and Workflows](../../wiki/Entrypoints-and-Workflows)** for how figure generation relates to the main analysis pipeline.
-- See **[Reproducibility Guide](../../wiki/Reproducibility-Guide)** for the broader manuscript workflow.
+- See **[Repository Structure](https://github.com/1234-Ariel-code/gvae/wiki/Repository-Structure)** for where `figures/` fits in the repo.
+- See **[Entrypoints and Workflows](https://github.com/1234-Ariel-code/gvae/wiki/Entrypoints-and-Workflows)** for how figure generation relates to the main analysis pipeline.
+- See **[Reproducibility Guide](https://github.com/1234-Ariel-code/gvae/wiki/Reproducibility-Guide)** for the broader manuscript workflow.

@@ -81,4 +81,4 @@ If you are unsure where to begin:
 - start with the package/demo layer first,
 - then move to the manuscript pipeline only if you need full reproduction.
 
-For details on where those entry points are, see **[Entrypoints and Workflows](../../wiki/Entrypoints-and-Workflows)**.
+For details on where those entry points are, see **[Entrypoints and Workflows](https://github.com/1234-Ariel-code/gvae/wiki/Entrypoints-and-Workflows)**.

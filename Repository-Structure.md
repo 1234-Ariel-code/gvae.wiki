@@ -68,4 +68,4 @@ The repository is easiest to understand if viewed as having two layers:
 
 - If you want to **use or inspect the package**, start with `gvae/`.
 - If you want to **reproduce the manuscript**, start with `archive/` and `figures/`.
-- If you want to understand which scripts are the actual entry points, see **[Entrypoints and Workflows](../../wiki/Entrypoints-and-Workflows)**.
+- If you want to understand which scripts are the actual entry points, see **[Entrypoints and Workflows](https://github.com/1234-Ariel-code/gvae/wiki/Entrypoints-and-Workflows)**.

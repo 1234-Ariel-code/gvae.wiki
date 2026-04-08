@@ -8,7 +8,7 @@ It depends on your goal.
 - For **package/software exploration**, the main entry point is **`gvae/`**.
 - For **figure recreation**, start in **`figures/`**.
 
-See **[Entrypoints and Workflows](../../wiki/Entrypoints-and-Workflows)**.
+See **[Entrypoints and Workflows](https://github.com/1234-Ariel-code/gvae/wiki/Entrypoints-and-Workflows)**.
 
 ---
 
@@ -18,7 +18,7 @@ Because the real genomic datasets used in the manuscript cannot be publicly redi
 
 Simulation/demo-compatible code is included so that external users can still test and understand the workflow.
 
-See **[Simulation vs Real-Data Pipelines](../../wiki/Simulation-vs-Real-Data-Pipelines)**.
+See **[Simulation vs Real-Data Pipelines](https://github.com/1234-Ariel-code/gvae/wiki/Simulation-vs-Real-Data-Pipelines)**.
 
 ---
 
@@ -28,7 +28,7 @@ See **[Simulation vs Real-Data Pipelines](../../wiki/Simulation-vs-Real-Data-Pip
 
 In most cases, they refer to the same methodological family.
 
-See **[Naming: gVAE vs qgVAE](../../wiki/gVAE-vs-qgVAE)**.
+See **[Naming: gVAE vs qgVAE](https://github.com/1234-Ariel-code/gvae/wiki/gVAE-vs-qgVAE)**.
 
 ---
 
@@ -43,7 +43,7 @@ The app is for:
 
 The full manuscript-scale training workflow is an HPC task for large genomic datasets.
 
-See **[Compute Requirements](../../wiki/Compute-Requirements)** and **[SLURM / HPC Usage](../../wiki/SLURM-/-HPC-Usage)**.
+See **[Compute Requirements](https://github.com/1234-Ariel-code/gvae/wiki/Compute-Requirements)** and **[SLURM / HPC Usage](https://github.com/1234-Ariel-code/gvae/wiki/SLURM-/-HPC-Usage)**.
 
 ---
 
@@ -54,7 +54,7 @@ This is intentional.
 - Python is used for model training, analysis, and pipeline logic.
 - R is used for statistical plotting and publication-quality figure generation.
 
-See **[Figure Generation](../../wiki/Figure-Generation)**.
+See **[Figure Generation](https://github.com/1234-Ariel-code/gvae/wiki/Figure-Generation)**.
 
 ---
 
@@ -70,7 +70,7 @@ Full manuscript reproduction may depend on:
 
 However, the repository is designed to make the workflow structure transparent and reproducible as far as possible.
 
-See **[Reproducibility Guide](../../wiki/Reproducibility-Guide)**.
+See **[Reproducibility Guide](https://github.com/1234-Ariel-code/gvae/wiki/Reproducibility-Guide)**.
 
 ---
 

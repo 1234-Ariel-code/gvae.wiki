@@ -28,7 +28,7 @@ See **[Simulation vs Real-Data Pipelines](../../wiki/Simulation-vs-Real-Data-Pip
 
 In most cases, they refer to the same methodological family.
 
-See **[Naming: gVAE vs qgVAE](../../wiki/Naming:-gVAE-vs-qgVAE)**.
+See **[Naming: gVAE vs qgVAE](../../wiki/gVAE-vs-qgVAE)**.
 
 ---
 

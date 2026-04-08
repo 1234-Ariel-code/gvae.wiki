@@ -60,6 +60,6 @@ This clarification helps explain why code may appear “split” or inconsistent
 
 ## Related pages
 
-- See **[Repository Structure](../../wiki/Repository-Structure)** for how the repo is organized.
-- See **[Entrypoints and Workflows](../../wiki/Entrypoints-and-Workflows)** for which code paths matter most for manuscript reproduction.
-- See **[FAQ](../../wiki/FAQ)** for common interpretation questions.
+- See **[Repository Structure](https://github.com/1234-Ariel-code/gvae/wiki/Repository-Structure)** for how the repo is organized.
+- See **[Entrypoints and Workflows](https://github.com/1234-Ariel-code/gvae/wiki/Entrypoints-and-Workflows)** for which code paths matter most for manuscript reproduction.
+- See **[FAQ](https://github.com/1234-Ariel-code/gvae/wiki/FAQ)** for common interpretation questions.

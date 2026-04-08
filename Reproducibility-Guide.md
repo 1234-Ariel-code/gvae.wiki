@@ -99,6 +99,6 @@ This repository is designed to be transparent about workflow structure even wher
 
 ## Related pages
 
-- See **[Simulation vs Real-Data Pipelines](../../wiki/Simulation-vs-Real-Data-Pipelines)** for why public and manuscript workflows differ.
-- See **[SLURM / HPC Usage](../../wiki/SLURM-/-HPC-Usage)** for the role of cluster execution.
-- See **[Figure Generation](../../wiki/Figure-Generation)** for downstream manuscript figures.
+- See **[Simulation vs Real-Data Pipelines](https://github.com/1234-Ariel-code/gvae/wiki/Simulation-vs-Real-Data-Pipelines)** for why public and manuscript workflows differ.
+- See **[SLURM / HPC Usage](https://github.com/1234-Ariel-code/gvae/wiki/SLURM-HPC-Usage)** for the role of cluster execution.
+- See **[Figure Generation](https://github.com/1234-Ariel-code/gvae/wiki/Figure-Generation)** for downstream manuscript figures.

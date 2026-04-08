@@ -89,6 +89,6 @@ The full training pipeline remains an HPC-scale workflow for large datasets.
 
 ## Related pages
 
-- See **[Compute Requirements](../../wiki/Compute-Requirements)** for expected resource levels.
-- See **[Entrypoints and Workflows](../../wiki/Entrypoints-and-Workflows)** for how the SLURM scripts fit into the main pipeline.
-- See **[Reproducibility Guide](../../wiki/Reproducibility-Guide)** for manuscript reproduction context.
+- See **[Compute Requirements](https://github.com/1234-Ariel-code/gvae/wiki/Compute-Requirements)** for expected resource levels.
+- See **[Entrypoints and Workflows](https://github.com/1234-Ariel-code/gvae/wiki/Entrypoints-and-Workflows)** for how the SLURM scripts fit into the main pipeline.
+- See **[Reproducibility Guide](https://github.com/1234-Ariel-code/gvae/wiki/Reproducibility-Guide)** for manuscript reproduction context.

@@ -34,10 +34,10 @@ If you are trying to explore the project as a Python package, start with **`gvae
 
 ## Start here
 
-- See **[Repository Structure](../../wiki/Repository-Structure)** for a map of the repo.
-- See **[Entrypoints and Workflows](../../wiki/Entrypoints-and-Workflows)** to understand what to run.
-- See **[Compute Requirements](../../wiki/Compute-Requirements)** for hardware and runtime expectations.
-- See **[Simulation vs Real-Data Pipelines](../../wiki/Simulation-vs-Real-Data-Pipelines)** for clarification on what uses real genomic data versus simulated examples.
+- See **[Repository Structure](https://github.com/1234-Ariel-code/gvae/wiki/Repository-Structure)** for a map of the repo.
+- See **[Entrypoints and Workflows](https://github.com/1234-Ariel-code/gvae/wiki/Entrypoints-and-Workflows)** to understand what to run.
+- See **[Compute Requirements](https://github.com/1234-Ariel-code/gvae/wiki/Compute-Requirements)** for hardware and runtime expectations.
+- See **[Simulation vs Real-Data Pipelines](https://github.com/1234-Ariel-code/gvae/wiki/Simulation-vs-Real-Data-Pipelines)** for clarification on what uses real genomic data versus simulated examples.
 
 ## Why this wiki exists
 

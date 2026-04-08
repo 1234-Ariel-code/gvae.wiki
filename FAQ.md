@@ -43,7 +43,7 @@ The app is for:
 
 The full manuscript-scale training workflow is an HPC task for large genomic datasets.
 
-See **[Compute Requirements](https://github.com/1234-Ariel-code/gvae/wiki/Compute-Requirements)** and **[SLURM / HPC Usage](https://github.com/1234-Ariel-code/gvae/wiki/SLURM-/-HPC-Usage)**.
+See **[Compute Requirements](https://github.com/1234-Ariel-code/gvae/wiki/Compute-Requirements)** and **[SLURM / HPC Usage](https://github.com/1234-Ariel-code/gvae/wiki/SLURM-HPC-Usage)**.
 
 ---
 

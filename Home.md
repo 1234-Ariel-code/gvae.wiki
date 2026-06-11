@@ -8,10 +8,10 @@ This wiki explains how the repository is organized, what the main entry points a
 
 This repository currently includes four main components:
 
-1. **The user-facing Python package** (`gvae/`)  
+1. **The user-facing Python package** (`demo/`)  
    This is the lightweight software-facing part of the project, intended for packaging, demonstrations, and future clean modular use.
 
-2. **The manuscript experiment pipeline** (`archive/`)  
+2. **The manuscript experiment pipeline** (`gvae/`)  
    This contains the main real-data training, analysis, and SLURM-based experiment scripts used for the paper.
 
 3. **Figure-generation code** (`figures/`)  

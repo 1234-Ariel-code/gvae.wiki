@@ -4,7 +4,7 @@ This page explains the role of the major folders in the repository.
 
 ## Top-level structure
 
-### `gvae/`
+### `demo/`
 This is the main Python package directory. It is intended to provide the software-facing implementation of the project in a more modular form.
 
 Typical contents may include:
@@ -16,7 +16,7 @@ Typical contents may include:
 
 **Important:** some code in this directory is included to support public demonstration and testing because the real genotype data used in the manuscript cannot be distributed.
 
-### `archive/`
+### `gvae/`
 This is the main **manuscript experiment directory**.
 
 It contains the real-data analysis pipeline used for the paper, including:
